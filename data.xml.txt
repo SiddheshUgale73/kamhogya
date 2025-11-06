@@ -1,0 +1,12 @@
+<students>
+  <student>
+    <name>Amit</name>
+    <marks>85</marks>
+    <age>21</age>
+  </student>
+  <student>
+    <name>Sneha</name>
+    <marks>90</marks>
+    <age>22</age>
+  </student>
+</students>
